@@ -4,123 +4,123 @@
       "filename": "de-minimis.json",
       "label": "De-minimis thresholds",
       "rowCount": 199,
-      "sha256": "63dd120a00a725fdf025b92aa0a7a115b767d9393dfafbd6293b4bd5a504b3f2",
+      "sha256": "4e3f46df5e1227ae654b3f38213ff7f371928b764dcb49fd5f6688f2cbe69b09",
       "sizeBytes": 70647
     },
     {
       "filename": "vat-rates.json",
       "label": "VAT / sales-tax rates",
       "rowCount": 382,
-      "sha256": "2b6cb478240e78141eb488307ab9ccd805a95d1502f8b4612708a68424753eb2",
+      "sha256": "0906cc96062f11005e2634c6df0173cf4e5a6f5a1c66f3bfca220e4eb513810d",
       "sizeBytes": 108123
     },
     {
       "filename": "fta-agreements.json",
       "label": "FTA agreement registry",
       "rowCount": 43,
-      "sha256": "3a6c3db785186f13023e681d4713696eeea47a3a2738be1be200dfbbf68eed3b",
+      "sha256": "d5ace41ac59a3870767550b941c9c855ca9e48d449f864a2f40b0b46f6bd7d3f",
       "sizeBytes": 19564
     },
     {
       "filename": "fta-preferential-rates.json",
       "label": "FTA preferential duty rates",
       "rowCount": 87430,
-      "sha256": "85a1758b317a84da41f31a217e171d1130ce1bda9faa31688604ce8c6dabd8ef",
+      "sha256": "965438f6831483d7226967c898ec1f02ec54dc0bf010e7c2e1a1894d4dc6823a",
       "sizeBytes": 57653874
     },
     {
       "filename": "additional-duties.json",
       "label": "Section 301 / additional duties",
       "rowCount": 1029,
-      "sha256": "22cd1cde19cd21621f6f00f3e4704b31a41edd2e483c4819823cae29c42ef5f0",
+      "sha256": "658ea4901393cb27744af2a6fed8f47ab8986f2757c4b0ad56378cc503df8cbd",
       "sizeBytes": 729257
     },
     {
       "filename": "add-cvd.json",
       "label": "Anti-dumping + countervailing duties",
       "rowCount": 78,
-      "sha256": "edea8533aa8fb6a81bb0beeb6050eab7d0a33fa71bc6cd13e41174bf64a06c5a",
+      "sha256": "5b32dc8e4b226c81522ba8c6370c812b6eb8287e2e13f28ce54852dfca62b74b",
       "sizeBytes": 56106
     },
     {
       "filename": "restricted-goods.json",
       "label": "Restricted / prohibited goods",
       "rowCount": 44,
-      "sha256": "be68752b9311b72d5fce2b67f8497fb547a3e954eeadfd4d0553cbb0763793e7",
+      "sha256": "a6c094cdbf83f6e9000b6d2f8075e818a05dabc5729ff179f2a661c2e0c5cf62",
       "sizeBytes": 19486
     },
     {
       "filename": "country-sanctions.json",
       "label": "Country sanctions",
       "rowCount": 18,
-      "sha256": "afa5a1c2a9ada8af6510f1a27edd7bdca9a5c90bc61b354b212b49122fd16d65",
+      "sha256": "4993b3e72a2cedf07b9f1df4d299d08e37509e0d0bf7bb870fa8bcd1c0fd61ea",
       "sizeBytes": 10902
     },
     {
       "filename": "excise-duties.json",
       "label": "Excise duties (alcohol/tobacco/fuel)",
       "rowCount": 29,
-      "sha256": "fdf1ea6be79ba4be99a7d2175ac7b40c4780bd58633f30e8ed02c8e5e4f0e0aa",
+      "sha256": "95ba09fa57d4eedf3acf715b20767669ac38fccfc4f777f26819de052aa8ea74",
       "sizeBytes": 16918
     },
     {
       "filename": "eccn.json",
       "label": "ECCN export classification codes",
       "rowCount": 8,
-      "sha256": "3108d943da7f5443b67cf2e60fb5e83f2e894b25f79e5678bc5f95cf0d0988b7",
+      "sha256": "05fdac76e9b372806dc4b11312f98427d707f29ca443dbde887bc0d4d26668e9",
       "sizeBytes": 3837
     },
     {
       "filename": "hazmat.json",
       "label": "Hazmat / dangerous-goods classifications",
       "rowCount": 45,
-      "sha256": "2674a7ef56774c1fb9c9d3f3fe4a93258045d21137b2fc7a70180870285ebc9c",
+      "sha256": "422bc50fc95258d5f5ebbcf61811e495cc7ebc4425332ce5e641352bc1667e28",
       "sizeBytes": 29758
     },
     {
       "filename": "preference-programs.json",
       "label": "Trade preference programs",
       "rowCount": 3808,
-      "sha256": "e387a8d04f69532699cbae20b0f1e7904e383a212225f55860139d7153d36efe",
+      "sha256": "148ddc630b503b25756b36894e97d926986d7ca66e889a0af24c87a44ad02d05",
       "sizeBytes": 2336895
     },
     {
       "filename": "tariff-rate-quotas.json",
       "label": "Tariff-rate quotas",
       "rowCount": 6,
-      "sha256": "05f8ebdcdcd3f38aad44930a17866b2356a096eea117744dd6385f2293b27add",
+      "sha256": "acdf41bcb1a833c32f0a60076485284ef7ca5b0f11ce0b0ecb253a74bfb24613",
       "sizeBytes": 4378
     },
     {
       "filename": "india-gst-states.json",
       "label": "India GST per-state rates",
       "rowCount": 72,
-      "sha256": "861f5d982ffbb35ad81709d0fe82518c5b9d7f82be3af526d343d216aecc0e50",
+      "sha256": "df07d187e0d53454c8c802c6fc424b94217a17997525de959713e8de6a1d7ce6",
       "sizeBytes": 20649
     },
     {
       "filename": "us-sales-tax.json",
       "label": "US state + metro sales-tax rates",
       "rowCount": 565,
-      "sha256": "a7c5c6c04e7fce2df9789eb058d49a0793d2fc8206ea2e34799ef2a2d942e2ba",
+      "sha256": "402fd678b89b479be523b2b73f502c88e8b53da2893e7607b7b2f0713d608d95",
       "sizeBytes": 186036
     },
     {
       "filename": "eu-oss-thresholds.json",
       "label": "EU OSS distance-selling thresholds",
       "rowCount": 27,
-      "sha256": "042e7aa4a337646c437461387887b975614dbee44efadffaecc3aa69741e5f03",
+      "sha256": "4e4909949b37b0483444af2654db86df961a03c020bfadcda9ebbbb3339597eb",
       "sizeBytes": 10423
     },
     {
       "filename": "canary-baseline.json",
       "label": "Landed-cost canary scenarios",
       "rowCount": 166,
-      "sha256": "09d2973b48ba4877c5f79edbfaf8efd46ef0932387ae10606d62c982f358968e",
+      "sha256": "0ab5664651a4741c3f0b637ea1b27702fa6cbef7f457a21dc4bce5e786522d76",
       "sizeBytes": 94423
     }
   ],
-  "generatedAt": "2026-12-03T04:44:10.852Z",
+  "generatedAt": "2026-12-04T04:36:24.836Z",
   "license": "MIT",
   "producer": "with-harmon/harmon-platform",
   "totalBytes": 61371276,
